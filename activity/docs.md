@@ -1,0 +1,7 @@
+# README coverage
+
+Automated checks for a root file named `README.md` on the default branch of each visible public repository owned by Shourya-dev29. Dates use UTC.
+
+| Date | Present | Checked | Missing |
+| --- | ---: | ---: | --- |
+| 2026-12-17 | 12 | 12 | None |
