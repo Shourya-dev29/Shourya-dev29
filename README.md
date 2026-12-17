@@ -1,89 +1,28 @@
-# Hey, I'm Shourya 👋
-
-### 💻 B.Tech CSE Student | Developer | AI/ML Enthusiast
-
-I'm a Computer Science Engineering student who enjoys building projects, experimenting with AI, and learning by creating real-world applications. 🚀
-
-- 🎓 Pursuing B.Tech in Computer Science Engineering at Sarala Birla University
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and software development
-- 🛠️ Learning by building projects and participating in hackathons
-- 🌱 Improving my programming, problem-solving, and development skills
-- 💡 I enjoy turning ideas into working projects
-- ⚡ Fun fact: I learn best by building things!
-
----
-
-## 🧑‍💻 About Me
-
-I'm a beginner-friendly project builder exploring the world of software engineering and AI. I enjoy experimenting with new technologies, collaborating on ideas, and developing applications that solve real problems.
-
-My current focus is on:
-- Full-stack development
-- AI-powered applications
-- Data Structures and Algorithms
-- Open-source collaboration
-- Building better projects, one step at a time
-
----
-
-## 🚀 Featured Project
-
-
-### 🔎 CampusFind — Smart Lost & Found
-A web application that helps students report, search,
-and claim lost items on campus.
-
-**Tech Stack:** Python, Flask, PostgreSQL, Supabase
-
-🌐 [Live Demo](https://campusfind-mv7d.onrender.com/)
-
-An AI-focused project that I'm developing as part of my journey in software development and hackathons.
-
-Explore the repository to see the code, implementation, and project progress.
-
----
-
-## 🛠️ Technologies & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,html,css,nodejs,mongodb,git,github,vscode,gcp" alt="Technologies and tools"/>
-</p>
-
-*Technologies displayed here represent my learning and development interests; my proficiency varies by technology.*
-
----
-
-## 📊 GitHub Statistics
-
+<img width="100%" src="https://raw.githubusercontent.com/Shourya-dev29/Shourya-dev29/main/assets/orbit.svg" alt="Shourya Kumar • Software development and applied AI" />
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shourya-dev29&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <a href="#selected-projects">Projects</a> &nbsp; ⟡ &nbsp;
+  <a href="#toolkit">Toolkit</a> &nbsp; ⟡ &nbsp;
+  <a href="https://github.com/Shourya-dev29?tab=repositories">All repositories ↗</a>
 </p>
+
+I'm **Shourya**, a B.Tech computer science student at **Sarala Birla University, Ranchi**. I build web apps and experiment with computer vision. Sometimes that means helping a classmate find a lost ID card. Other times it means making a virtual X-ray window move between two hands.
+
+## Selected projects
+
+| Project | What you can do | Built with |
+| :--- | :--- | :--- |
+| [**CampusFind**](https://github.com/Shourya-dev29/CampusFind) · [Demo ↗](https://campusfind-mv7d.onrender.com/) | Report a lost item, search campus listings and submit a claim. | Python · Flask · PostgreSQL · Supabase |
+| [**X-Ray Hand Tracker**](https://github.com/Shourya-dev29/xray-hand-tracker) | Move your hands to stretch a simulated X-ray window in the browser. | MediaPipe · Three.js · React |
+| [**NEXUS**](https://github.com/Shourya-dev29/nexus-ai-career-os) | Explore connections between skills, projects and certificates in a knowledge graph. | Next.js · FastAPI · Neo4j |
+| [**Pocket Buddy**](https://github.com/Shourya-dev29/pocket-buddy) | Meet Mochi and Pudding in a pixel-art pet game with local multiplayer. | HTML · CSS · JavaScript |
+
+## Toolkit
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,react,nextjs,flask,postgres,supabase,git&amp;theme=dark&amp;perline=6" alt="Python, C, C++, Java, JavaScript, TypeScript, React, Next.js, Flask, PostgreSQL, Supabase and Git" />
+
+I'm working on data structures and algorithms, and learning how to bring machine learning models into web apps. I'm open to hackathon teams and open-source collaborations.
 
 ---
 
-## 🏆 My Goals
-
-- 🚀 Build impactful software and AI projects
-- 🧠 Strengthen my DSA and programming fundamentals
-- 🤖 Explore practical AI/ML applications
-- 🌍 Contribute to open-source projects
-- 🤝 Connect with developers and learn from the community
-
----
-
-## 🤝 Let's Connect
-
-<p align="left">
-  <a href="https://github.com/Shourya-dev29">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>Building. Learning. Improving. 🚀</b>
-  <br/>
-  ⭐ Thanks for visiting my profile!
-</p>
+**Automated GitHub snapshots** &nbsp; [Repositories](https://github.com/Shourya-dev29/Shourya-dev29/tree/main/activity) · [Project versions](https://github.com/Shourya-dev29/Shourya-dev29/blob/main/activity/versions.md) · [README coverage](https://github.com/Shourya-dev29/Shourya-dev29/blob/main/activity/docs.md)
